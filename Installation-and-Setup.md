@@ -21,7 +21,8 @@
 ### Docker Pull Nginx :
 ![image](https://github.com/user-attachments/assets/93c063c7-2673-4353-86b2-09ffe4b44bf5)
 
-https://imgflip.com/i/9024rp
+![:)](https://i.imgflip.com/9024rp.jpg)
+
 
 
 
