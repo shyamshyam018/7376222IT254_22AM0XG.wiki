@@ -25,5 +25,6 @@
 ### Website Successfully Containarized
 ![image](https://github.com/user-attachments/assets/234a4a2e-1718-400a-97a5-08a6ab5bfc4f)
 
-![:)](https://imgflip.com/i/90278jC)
+![:)](https://i.imgflip.com/90278j.jpg)
+
 
