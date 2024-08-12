@@ -1,4 +1,3 @@
-## Welcome to the 7376222IT254_22AM0XG wiki!
 
 ### DockerHub Registration Dashbaord :
 ![image](https://github.com/user-attachments/assets/17a822b8-eb60-4c4d-8509-478845dd8d72)
