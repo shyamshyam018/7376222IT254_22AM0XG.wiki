@@ -10,10 +10,7 @@
 ### Listing all the existing Images
 ![image](https://github.com/user-attachments/assets/be6b997b-ab4f-4c90-85e9-af370b6584be)
 
-### Building the Container
-![image](https://github.com/user-attachments/assets/dabc53a4-1763-4a4d-b608-21961f344473)
-
-### Running the Container
+### Building && Running the Container
 ![image](https://github.com/user-attachments/assets/8ddd0ca6-c5f9-4fc7-ba2f-28f27286cd8b)
 
 ### Pushing the Container to DockerHub
